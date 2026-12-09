@@ -1,20 +1,20 @@
 {
-  "name": "fastapi_cache2",
-  "package": "fastapi-cache2",
-  "version": "1.0.0",
-  "title": "مكتبة fastapi_cache2 — مكتبة fastapi_cache للغة APL للغة APL",
-  "description": "مكتبة fastapi_cache للغة APL. كلمات عربية للغة APL تلف حزمة fastapi_cache.",
-  "entry": "fastapi_cache2_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "fastapi-cache2"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "fastapi_cache2"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-fastapi_cache2"
+ "name": "fastapi_cache2",
+ "package": "fastapi-cache2",
+ "version": "1.0.0",
+ "title": "مكتبة fastapi_cache2 للغة APL",
+ "description": "مكتبة fastapi_cache للغة APL. كلمات عربية للغة APL تلف حزمة fastapi_cache.",
+ "entry": "fastapi_cache2_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "fastapi-cache2"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "fastapi_cache2"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-fastapi_cache2"
 }
